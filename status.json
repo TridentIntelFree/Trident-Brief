@@ -1,0 +1,92 @@
+{
+  "version": "1.41.1",
+  "fetched_at": "2026-12-05T19:01:31.287025+00:00",
+  "collected": {
+    "quakes": 259,
+    "launches": 10,
+    "alerts": 54,
+    "disasters": 77,
+    "vessels": 1173,
+    "navwarn": 11,
+    "gdelt": 6,
+    "gdelt_detail": {
+      "slices": 8,
+      "asked": 8,
+      "rows": 5407,
+      "conflict_rows": 166,
+      "hotspots": 6,
+      "latest": "2026-12-05 19:00 UTC"
+    },
+    "wire": 98,
+    "wire_detail": {
+      "BBC": 8,
+      "Al Jazeera": 8,
+      "Guardian": 8,
+      "DW": 3,
+      "France 24": 8,
+      "NPR": 2,
+      "Kyiv Independent": 8,
+      "Ukrainska Pravda": 8,
+      "Middle East Eye": 8,
+      "Jerusalem Post": 8,
+      "The Diplomat": 0,
+      "NK News": 0,
+      "Taipei Times": 8,
+      "Africanews": 8,
+      "USNI News": 0,
+      "The War Zone": 1,
+      "Breaking Defense": 0,
+      "Defense News": 0,
+      "gCaptain": 0,
+      "SpaceNews": 0,
+      "BleepingComputer": 2,
+      "The Record": 0,
+      "Krebs": 0,
+      "CISA advisories": 0,
+      "NPR US": 8,
+      "Numbers Stations": 0,
+      "CISA KEV": 4,
+      "signals kept": 0
+    },
+    "aircraft": 4020,
+    "appalachia": {
+      "built_at": "2026-11-25T17:17:58Z",
+      "complete": true,
+      "sections": {
+        "total": 14,
+        "lines": 14,
+        "points": 14,
+        "with_ways": 14
+      },
+      "ways": 2116,
+      "pois": 2534,
+      "path_mi": 2107.5,
+      "kb": 670
+    },
+    "xai_browser": {
+      "ok": true,
+      "status": 200,
+      "allow_origin": "*",
+      "allow_headers": "*"
+    },
+    "gpsjam": {
+      "runs": 1,
+      "checked": 3257,
+      "cells_seen": 714,
+      "flagged": 18
+    },
+    "satellites": {
+      "P": 19790,
+      "R": 2226,
+      "D": 10425,
+      "U": 584
+    }
+  },
+  "assets_kb": {
+    "earth_day.jpg": 1427,
+    "earth_night.png": 717,
+    "three.module.js": 1243
+  },
+  "collection": null,
+  "errors": {}
+}
